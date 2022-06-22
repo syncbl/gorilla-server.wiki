@@ -1,4 +1,4 @@
 Welcome to the gorilla-server wiki!
 
-Preparation
+Initial steps
 * [Environment Setup](Environment-Setup)
